@@ -1,0 +1,399 @@
+{
+  "ok": true,
+  "engine": "PlayCanvas 2.5.0",
+  "chromium": "160.0.8195.19",
+  "node": "v22.22.3",
+  "seed": 15604,
+  "clock": "30 Hz • virtual monotonic clock • browser keyboard",
+  "module": "solution",
+  "count": 15373,
+  "frames": 15282,
+  "tests": {
+    "T1": {
+      "racingFrames": 1800,
+      "ticks": 1804,
+      "lastRace": {
+        "frame": 1800,
+        "distance": 1800,
+        "lane": "L",
+        "hp": 6,
+        "coins": 0,
+        "gates": 9,
+        "mode": "finish",
+        "repairedLap": 2
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T2": {
+      "racingFrames": 1323,
+      "ticks": 1327,
+      "lastRace": {
+        "frame": 1323,
+        "distance": 1323,
+        "lane": "L",
+        "hp": 0,
+        "coins": 1,
+        "gates": 7,
+        "mode": "flat",
+        "repairedLap": 1
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T3": {
+      "racingFrames": 1800,
+      "ticks": 1804,
+      "lastRace": {
+        "frame": 1800,
+        "distance": 1800,
+        "lane": "L",
+        "hp": 6,
+        "coins": 0,
+        "gates": 9,
+        "mode": "finish",
+        "repairedLap": 2
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T4": {
+      "racingFrames": 1800,
+      "ticks": 1804,
+      "lastRace": {
+        "frame": 1800,
+        "distance": 1800,
+        "lane": "L",
+        "hp": 6,
+        "coins": 0,
+        "gates": 9,
+        "mode": "finish",
+        "repairedLap": 2
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T5": {
+      "racingFrames": 360,
+      "ticks": 364,
+      "lastRace": {
+        "frame": 360,
+        "distance": 360,
+        "lane": "L",
+        "hp": 100,
+        "coins": 1,
+        "gates": 1,
+        "mode": "miss",
+        "repairedLap": 1
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T6": {
+      "racingFrames": 1860,
+      "ticks": 1864,
+      "lastRace": {
+        "frame": 1860,
+        "distance": 1800,
+        "lane": "L",
+        "hp": 6,
+        "coins": 0,
+        "gates": 9,
+        "mode": "finish",
+        "repairedLap": 2
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T7": {
+      "racingFrames": 1860,
+      "ticks": 1864,
+      "lastRace": {
+        "frame": 1860,
+        "distance": 1799,
+        "lane": "L",
+        "hp": 6,
+        "coins": 0,
+        "gates": 9,
+        "mode": "timeout",
+        "repairedLap": 2
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T8": {
+      "racingFrames": 127,
+      "ticks": 161,
+      "lastRace": {
+        "frame": 127,
+        "distance": 127,
+        "lane": "L",
+        "hp": 73,
+        "coins": 2,
+        "gates": 1,
+        "mode": "run",
+        "repairedLap": 0
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T9": {
+      "racingFrames": 135,
+      "ticks": 138,
+      "lastRace": {
+        "frame": 135,
+        "distance": 127,
+        "lane": "L",
+        "hp": 73,
+        "coins": 2,
+        "gates": 1,
+        "mode": "run",
+        "repairedLap": 0
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T10": {
+      "racingFrames": 204,
+      "ticks": 207,
+      "lastRace": {
+        "frame": 204,
+        "distance": 202,
+        "lane": "R",
+        "hp": 100,
+        "coins": 1,
+        "gates": 1,
+        "mode": "run",
+        "repairedLap": 1
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T11": {
+      "racingFrames": 803,
+      "ticks": 806,
+      "lastRace": {
+        "frame": 803,
+        "distance": 803,
+        "lane": "R",
+        "hp": 56,
+        "coins": 1,
+        "gates": 4,
+        "mode": "run",
+        "repairedLap": 2
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T12": {
+      "racingFrames": 546,
+      "ticks": 552,
+      "lastRace": {
+        "frame": 546,
+        "distance": 545,
+        "lane": "L",
+        "hp": 75,
+        "coins": 1,
+        "gates": 3,
+        "mode": "run",
+        "repairedLap": 1
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T13": {
+      "racingFrames": 1800,
+      "ticks": 1804,
+      "lastRace": {
+        "frame": 1800,
+        "distance": 1800,
+        "lane": "L",
+        "hp": 6,
+        "coins": 0,
+        "gates": 9,
+        "mode": "finish",
+        "repairedLap": 2
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T14": {
+      "racingFrames": 540,
+      "ticks": 543,
+      "lastRace": {
+        "frame": 540,
+        "distance": 540,
+        "lane": "L",
+        "hp": 48,
+        "coins": 2,
+        "gates": 3,
+        "mode": "run",
+        "repairedLap": 0
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T15": {
+      "racingFrames": 244,
+      "ticks": 247,
+      "lastRace": {
+        "frame": 244,
+        "distance": 242,
+        "lane": "R",
+        "hp": 100,
+        "coins": 1,
+        "gates": 1,
+        "mode": "run",
+        "repairedLap": 1
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    },
+    "T16": {
+      "racingFrames": 80,
+      "ticks": 84,
+      "lastRace": {
+        "frame": 80,
+        "distance": 80,
+        "lane": "R",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "miss",
+        "repairedLap": 0
+      },
+      "afterR": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "ready",
+        "repairedLap": 0
+      }
+    }
+  },
+  "errors": [],
+  "webgl2": true
+}

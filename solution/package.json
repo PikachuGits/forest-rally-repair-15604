@@ -1,0 +1,20 @@
+{
+  "name": "canopy-rally-solution",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc && node build.mjs",
+    "dev": "npm run build && node server.mjs",
+    "test": "npm run build && node ../tests/judge.mjs",
+    "live": "npm run build && node ../tests/live.mjs",
+    "mutation": "npm run build && node ../tests/mutate.mjs"
+  },
+  "dependencies": {
+    "playcanvas": "2.5.0"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0",
+    "typescript": "5.8.3"
+  }
+}

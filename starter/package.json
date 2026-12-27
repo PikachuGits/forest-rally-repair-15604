@@ -1,0 +1,12 @@
+{
+  "name": "canopy-rally-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc && node build.mjs",
+    "dev": "npm run build && node server.mjs"
+  },
+  "dependencies": { "playcanvas": "2.5.0" },
+  "devDependencies": { "typescript": "5.8.3" }
+}

@@ -1,0 +1,110 @@
+{
+  "chromium": "160.0.8195.19",
+  "clock": "native",
+  "runs": [
+    {
+      "wallMs": 61599,
+      "keys": {},
+      "frame": 1800,
+      "distance": 1800,
+      "lane": "L",
+      "hp": 6,
+      "coins": 0,
+      "gates": 9,
+      "mode": "finish",
+      "repairedLap": 2
+    },
+    {
+      "wallMs": 107947,
+      "keys": {},
+      "frame": 1323,
+      "distance": 1323,
+      "lane": "L",
+      "hp": 0,
+      "coins": 1,
+      "gates": 7,
+      "mode": "flat",
+      "repairedLap": 1
+    }
+  ],
+  "errors": [],
+  "repairs": [
+    {
+      "wallMs": 8841,
+      "keys": {
+        "Space": true
+      },
+      "frame": 217,
+      "distance": 217,
+      "lane": "R",
+      "hp": 100,
+      "coins": 1,
+      "gates": 1,
+      "mode": "run",
+      "repairedLap": 1
+    },
+    {
+      "wallMs": 28601,
+      "keys": {
+        "Space": true
+      },
+      "frame": 810,
+      "distance": 810,
+      "lane": "R",
+      "hp": 83,
+      "coins": 0,
+      "gates": 4,
+      "mode": "run",
+      "repairedLap": 2
+    },
+    {
+      "wallMs": 71208,
+      "keys": {
+        "Space": true
+      },
+      "frame": 221,
+      "distance": 221,
+      "lane": "R",
+      "hp": 100,
+      "coins": 1,
+      "gates": 1,
+      "mode": "run",
+      "repairedLap": 1
+    },
+    {
+      "wallMs": 92117,
+      "keys": {
+        "Space": true
+      },
+      "frame": 847,
+      "distance": 847,
+      "lane": "R",
+      "hp": 48,
+      "coins": 1,
+      "gates": 4,
+      "mode": "run",
+      "repairedLap": 1
+    }
+  ],
+  "reset": {
+    "wallMs": 109286,
+    "keys": {
+      "R": true
+    },
+    "frame": 0,
+    "distance": 0,
+    "lane": "L",
+    "hp": 100,
+    "coins": 2,
+    "gates": 0,
+    "mode": "ready",
+    "repairedLap": 0
+  },
+  "score": {
+    "9 gates": 1,
+    "repair cap": 1,
+    "no charge outside": 1,
+    "finish in time": 1
+  },
+  "ok": true
+}

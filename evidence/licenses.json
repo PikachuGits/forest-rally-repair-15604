@@ -1,0 +1,129 @@
+{
+  "ok": true,
+  "entries": 10,
+  "distinct": 6,
+  "noticeFiles": 19,
+  "packages": [
+    {
+      "project": "starter",
+      "name": "@types/webxr",
+      "version": "0.5.24",
+      "license": "MIT",
+      "author": "DefinitelyTyped / Microsoft",
+      "kind": "transitive",
+      "source": "https://registry.npmjs.org/@types/webxr/-/webxr-0.5.24.tgz",
+      "files": 1
+    },
+    {
+      "project": "starter",
+      "name": "@webgpu/types",
+      "version": "0.1.74",
+      "license": "BSD-3-Clause",
+      "author": "WebGPU Developers",
+      "kind": "transitive",
+      "source": "https://registry.npmjs.org/@webgpu/types/-/types-0.1.74.tgz",
+      "files": 1
+    },
+    {
+      "project": "starter",
+      "name": "playcanvas",
+      "version": "2.5.0",
+      "license": "MIT",
+      "author": "PlayCanvas Ltd.",
+      "kind": "direct",
+      "source": "https://registry.npmjs.org/playcanvas/-/playcanvas-2.5.0.tgz",
+      "files": 3
+    },
+    {
+      "project": "starter",
+      "name": "typescript",
+      "version": "5.8.3",
+      "license": "Apache-2.0",
+      "author": "Microsoft",
+      "kind": "direct",
+      "source": "https://registry.npmjs.org/typescript/-/typescript-5.8.3.tgz",
+      "files": 2
+    },
+    {
+      "project": "solution",
+      "name": "@types/webxr",
+      "version": "0.5.24",
+      "license": "MIT",
+      "author": "DefinitelyTyped / Microsoft",
+      "kind": "transitive",
+      "source": "https://registry.npmjs.org/@types/webxr/-/webxr-0.5.24.tgz",
+      "files": 1
+    },
+    {
+      "project": "solution",
+      "name": "@webgpu/types",
+      "version": "0.1.74",
+      "license": "BSD-3-Clause",
+      "author": "WebGPU Developers",
+      "kind": "transitive",
+      "source": "https://registry.npmjs.org/@webgpu/types/-/types-0.1.74.tgz",
+      "files": 1
+    },
+    {
+      "project": "solution",
+      "name": "playcanvas",
+      "version": "2.5.0",
+      "license": "MIT",
+      "author": "PlayCanvas Ltd.",
+      "kind": "direct",
+      "source": "https://registry.npmjs.org/playcanvas/-/playcanvas-2.5.0.tgz",
+      "files": 3
+    },
+    {
+      "project": "solution",
+      "name": "playwright",
+      "version": "1.66.0",
+      "license": "Apache-2.0",
+      "author": "Microsoft",
+      "kind": "direct",
+      "source": "https://registry.npmjs.org/playwright/-/playwright-1.66.0.tgz",
+      "files": 6
+    },
+    {
+      "project": "solution",
+      "name": "playwright-core",
+      "version": "1.66.0",
+      "license": "Apache-2.0",
+      "author": "Microsoft",
+      "kind": "transitive",
+      "source": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.0.tgz",
+      "files": 6
+    },
+    {
+      "project": "solution",
+      "name": "typescript",
+      "version": "5.8.3",
+      "license": "Apache-2.0",
+      "author": "Microsoft",
+      "kind": "direct",
+      "source": "https://registry.npmjs.org/typescript/-/typescript-5.8.3.tgz",
+      "files": 2
+    }
+  ],
+  "notices": {
+    "licenses/@types/webxr/LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "licenses/@webgpu/types/LICENSE": "ad88400fc55c2871ba2ed33930dc13001ef01907c2ddcbfa3caa8656e9142f05",
+    "licenses/playcanvas/LICENSE": "0013f39523f1719669c31907f06ca42efc1bb582afe2a4fc2439f6635416b648",
+    "licenses/playcanvas/scripts/textmesh/earcut-license.txt": "cd661c432ea8243974e6fde6fc433ebee3e96525ca8b66321b9d9971674ede60",
+    "licenses/playcanvas/scripts/textmesh/opentype-license.txt": "a5b87c9bc191e7f9c06b07bd7cbbed3ed846dfdb50e859484b2c245aa1ab2e61",
+    "licenses/typescript/LICENSE.txt": "a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47",
+    "licenses/typescript/ThirdPartyNoticeText.txt": "1af3c68039c57e539422da82a4faada506ce6d0ea6f90e0b699d02dbcdb7a90c",
+    "licenses/playwright/LICENSE": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+    "licenses/playwright/NOTICE": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d",
+    "licenses/playwright/ThirdPartyNotices.txt": "b17ac0bd6f4b8207e440639cc8e0ba1bf1d9eaf9b12236764ab93b346c7abd8e",
+    "licenses/playwright/lib/matchers/expect.js.LICENSE": "1430642774a958cc1734cf56f0b05d3d4c03a17205e83b0f14bf172a1d9767ad",
+    "licenses/playwright/lib/transform/babelBundle.js.LICENSE": "2018f402988d0cff56531005b77bce7c2816a34d0c157ecb510043abd41b1ad3",
+    "licenses/playwright/lib/transform/esmLoader.js.LICENSE": "474a8373ea4d980c07874bffb7c47b057eb2aa4fe5917cf67e3d3035e7322c38",
+    "licenses/playwright-core/LICENSE": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+    "licenses/playwright-core/NOTICE": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d",
+    "licenses/playwright-core/ThirdPartyNotices.txt": "a549d329bad8806fe279f0ecae0fc0270dec7e7c2dc8ec10f90e394f7c32b144",
+    "licenses/playwright-core/lib/serverRegistry.js.LICENSE": "3098a6efcbc11752cbdf6075fa65480f5470f78c8d981fab9c0796dc9a41cefe",
+    "licenses/playwright-core/lib/utilsBundle.js.LICENSE": "028005f9a80aa21866d959a6feca478bdf4d3563e773641196dcfc84917aef4f",
+    "licenses/playwright-core/lib/webp_codec.LICENSE": "995c7ee35aceb7666829b7a501ca89c0864e12b493c1174b155774ab1e03d831"
+  }
+}

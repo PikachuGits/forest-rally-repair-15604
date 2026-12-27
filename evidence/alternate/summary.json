@@ -1,0 +1,48 @@
+{
+  "ok": false,
+  "engine": "PlayCanvas 2.5.0",
+  "chromium": "160.0.8195.19",
+  "node": "v22.22.3",
+  "seed": 15604,
+  "clock": "30 Hz • virtual monotonic clock • browser keyboard",
+  "module": "alternate",
+  "count": 3,
+  "frames": 1,
+  "tests": {},
+  "errors": [],
+  "webgl2": true,
+  "firstDifference": {
+    "id": "T1",
+    "tick": 3,
+    "frame": 1,
+    "field": "frame",
+    "expected": 1,
+    "actual": 0,
+    "expectedRow": {
+      "keys": {},
+      "state": {
+        "frame": 1,
+        "distance": 1,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "run",
+        "repairedLap": 0
+      }
+    },
+    "actualRow": {
+      "keys": {},
+      "state": {
+        "frame": 0,
+        "distance": 0,
+        "lane": "L",
+        "hp": 100,
+        "coins": 2,
+        "gates": 0,
+        "mode": "run",
+        "repairedLap": 0
+      }
+    }
+  }
+}

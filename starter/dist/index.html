@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>森林越野修复站 · 起始工程</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"playcanvas":"./playcanvas.mjs"}}</script></head>
+<body>
+<canvas id="world" aria-label="林海环线 3D 赛道"></canvas>
+<main id="app">
+<section id="bench">
+  <small>CANOPY RALLY　 /　 STARTER</small>
+  <h3>森林越野修复站</h3>
+  <p>当前是静态试车台。请补全 src/rules.ts 的 step 和比赛界面。</p>
+  <strong id="input">按 Enter 试车 · A / D 换道</strong>
+  <div id="out"></div>
+</section>
+<footer><div><button data-key="A">A</button> 左道</div><div><button data-key="D">D</button> 右道</div><div><button data-key="S">S</button> 按住停车</div><div><button data-key="Space">SPACE</button> 维修 +35</div><div><button data-key="Esc">ESC</button> 暂停</div><div><button data-key="R">R</button> 重开</div></footer>
+<div id="loading">正在铺设林道…</div>
+</main>
+<script type="module" src="./main.js"></script></body></html>

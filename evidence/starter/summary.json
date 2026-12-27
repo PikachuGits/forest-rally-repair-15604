@@ -1,0 +1,36 @@
+{
+  "chromium": "160.0.8195.19",
+  "device": {
+    "webgl2": true,
+    "width": 1280,
+    "height": 720
+  },
+  "log": [
+    {
+      "key": "Enter",
+      "expected": "run",
+      "actual": "run · 左道 · 0 m · 0 帧 · 100 耐久 · 2 币 · 0 门",
+      "label": "收到输入　Enter"
+    },
+    {
+      "key": "d",
+      "expected": "右道",
+      "actual": "run · 右道 · 0 m · 0 帧 · 100 耐久 · 2 币 · 0 门",
+      "label": "收到输入　D"
+    },
+    {
+      "key": "a",
+      "expected": "左道",
+      "actual": "run · 左道 · 0 m · 0 帧 · 100 耐久 · 2 币 · 0 门",
+      "label": "收到输入　A"
+    },
+    {
+      "key": "r",
+      "expected": "ready",
+      "actual": "ready · 左道 · 0 m · 0 帧 · 100 耐久 · 2 币 · 0 门",
+      "label": "收到输入　R"
+    }
+  ],
+  "errors": [],
+  "ok": true
+}

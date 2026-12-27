@@ -1,0 +1,43 @@
+{
+  "change": "right lane end 240 -> 241",
+  "judgeExit": 1,
+  "caught": true,
+  "diff": {
+    "id": "T2",
+    "tick": 843,
+    "frame": 841,
+    "field": "hp",
+    "expected": 48,
+    "actual": 83,
+    "expectedRow": {
+      "keys": {
+        "Space": true
+      },
+      "state": {
+        "frame": 841,
+        "distance": 841,
+        "lane": "R",
+        "hp": 48,
+        "coins": 1,
+        "gates": 4,
+        "mode": "run",
+        "repairedLap": 1
+      }
+    },
+    "actualRow": {
+      "keys": {
+        "Space": true
+      },
+      "state": {
+        "frame": 841,
+        "distance": 841,
+        "lane": "R",
+        "hp": 83,
+        "coins": 0,
+        "gates": 4,
+        "mode": "run",
+        "repairedLap": 2
+      }
+    }
+  }
+}

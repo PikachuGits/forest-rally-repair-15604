@@ -1,0 +1,79 @@
+*{box-sizing:border-box}
+:root{--lime:#e0ff63;--ink:#102b2a;--white:#fff9de;--panel:rgba(9,34,35,.92);--mint:#62f4bc;--orange:#ff8b4e;color:var(--white);font:600 clamp(13px,1.14vw,19px)/1.38 Arial,"PingFang SC","Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+body{margin:0;background:#153831;user-select:none;overflow:hidden}
+#world,#app,#shade,#overlay,#loading{position:absolute;inset:0;width:100%;height:100%}
+[hidden]{display:none!important}
+#shade{background:linear-gradient(90deg,#082321f5,#0c2c2ae5 20%,#14322884 41%,transparent 67%),linear-gradient(0deg,#092c2ac2,transparent 27%)}
+header,footer,#strip,#route>div,.tools,#brand,#badge,#health,#repair,#nav{display:flex;align-items:center}
+header{position:absolute;top:4.5%;left:6%;right:5%;justify-content:space-between;z-index:3}
+#brand{gap:.76rem;letter-spacing:.14em;font-weight:900;font-size:1.28rem;line-height:1.12}
+#brand svg{width:3.6rem;height:2.85rem;fill:var(--lime);color:var(--lime);stroke:none}
+small{display:block;font-size:.74rem;letter-spacing:.11em;font-weight:700;line-height:1.4}
+#brand small{margin-top:.29rem;letter-spacing:.22em;font-size:.61rem;color:var(--lime)}
+svg{width:1.45rem;height:1.45rem;stroke:currentColor;stroke-width:1.9;fill:none;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.tools{gap:.48rem}
+button,kbd{font:inherit;font-weight:800;border:none;color:inherit;background:none}
+button{cursor:pointer;touch-action:none}
+.tools button{background:var(--panel);border:1px solid #fff5;border-radius:.48rem;height:2.64rem;padding:0 .88rem;font-size:.84rem}
+#mute{padding:0;width:2.64rem}
+#mute.off{color:#fd8156;text-decoration:line-through}
+#mute.off:after{content:'╱';position:absolute;transform:translateX(-1.36rem);font-size:1.32rem}
+button:hover,.tools button:hover,footer button.down,.tools button.down,button:focus-visible{background:var(--lime);color:var(--ink);outline:none}
+#home{position:absolute;left:6.7%;top:48%;transform:translateY(-46%)}
+.strap{color:var(--lime);font-size:.8rem;letter-spacing:.2em;font-weight:900}
+.strap i{display:inline-block;width:2.45rem;height:.22rem;vertical-align:middle;background:currentColor;margin-right:.55rem}
+h1{font-size:min(7.86vw,13vh);font-style:italic;line-height:1.02;margin:.18em 0 .28em -.04em;letter-spacing:-.055em;transform:skewX(-5deg);text-shadow:.035em .055em 0 #031e2088;-webkit-text-stroke:.026em}
+h1 strong{color:var(--lime)}
+h1 em{color:#ff7942;letter-spacing:-.064em;margin-left:.17em;font-size:.94em;font-family:Arial Black,Arial}
+h3{font-size:1.44rem;margin:0 0 .5rem;letter-spacing:.025em}
+h3 b{color:var(--lime);margin:0 .42rem}
+p{margin:.55rem 0 1.68rem;color:#f2f4df;font-weight:500;font-size:1.04rem;line-height:1.85;text-shadow:0 1px 3px #112a25}
+p strong{font-weight:800;color:var(--lime)}
+.primary{background:var(--lime);color:var(--ink);padding:1rem 1.7rem;font-size:1.34rem;font-weight:900;clip-path:polygon(5% 0,100% 0,95% 100%,0 100%);min-width:16.8rem;transition:transform .15s}
+.primary:hover,.primary:focus-visible{transform:translateY(-3px);background:white}
+.primary span{margin-left:2.1rem;letter-spacing:-.14em}
+kbd{border:1.5px solid;border-radius:.24rem;font-size:.74rem;padding:.17rem .4rem;vertical-align:.13rem;margin-left:.6rem}
+#badge{position:absolute;bottom:15%;right:6%;gap:.85rem;font-size:1.24rem;letter-spacing:.1em;text-shadow:0 2px 4px #0b2626}
+#badge b{font:bold italic 3.25rem/1 Arial;letter-spacing:-.045em;color:var(--lime);border-right:2px solid #fff8;padding-right:.85rem;transform:skewX(-6deg)}
+#badge small{font-size:.69rem}
+footer{position:absolute;bottom:0;width:100%;height:8.3%;min-height:3.36rem;justify-content:center;gap:3.35vw;background:#092526ed;border-top:1px solid #e9ffc636;font-size:.91rem}
+footer button{border:1px solid #e9feeb8a;min-width:2rem;padding:.27rem .46rem;border-radius:.33rem;font-size:.88rem;margin-right:.26rem;box-shadow:0 2px #e5fff13b}
+#loading,#overlay{display:grid;place-items:center;background:var(--ink);z-index:5}
+.racing header{top:3%;left:2.4%;right:2.4%;justify-content:flex-end}
+.racing #brand{display:none}
+#strip{position:absolute;left:2.4%;top:3%;background:var(--panel);padding:.85rem 1.52rem .85rem 1.14rem;clip-path:polygon(0 0,100% 0,calc(100% - 1.2rem) 100%,0 100%);gap:1.43rem;border-left:.38rem solid var(--lime)}
+.pod b,#drive b,#health b{font:bold italic 2.05rem/1.1 Arial;letter-spacing:-.03em;color:var(--lime)}
+.pod span,#strip small,#roadname,#drive small{color:#c6d4c5}
+.timer{min-width:7.1rem}
+#route{width:27vw}
+#route>div{justify-content:space-between;font-size:.9rem}
+#roadname{font-size:.8rem}
+.rail{position:relative;margin-top:.8rem;height:.57rem;background:linear-gradient(90deg,#ffffff36 16.7%,#be643d 16.7% 21.17%,#ffffff36 21.17% 33.33%,#00bd88 33.33% 40%,#ffffff36 40% 66.67%,#be643d 66.67% 70.83%,#ffffff36 70.83%)}
+#progress{height:100%;background:var(--lime);border-right:3px solid white}
+.rail i{position:absolute;top:-25%;height:150%;width:3px;background:var(--white)}
+#nav{position:absolute;top:16.6%;left:50%;transform:translateX(-50%);gap:.88rem;background:var(--panel);border:1px solid #fff4;border-radius:.59rem;overflow:hidden;padding-right:1.2rem}
+#dir{display:grid;place-items:center;font:bold 2.48rem/1 Arial;min-width:4.35rem;height:4.17rem;background:var(--lime);color:var(--ink)}
+#next{letter-spacing:.05em;color:#cfe7db}
+#cue{font-size:1.34rem}
+#toast{position:absolute;top:30%;left:50%;transform:translateX(-50%) skewX(-6deg);background:var(--lime);color:var(--ink);padding:.45rem 1rem;font-size:1.08rem;font-weight:900}
+#dash,#drive{position:absolute;bottom:11.8%;background:var(--panel);padding:1.1rem 1.24rem;border-radius:.67rem;border:1px solid #fff4}
+#dash{left:2.4%;width:16.4rem}
+#health,#repair{gap:.6rem}
+#health b,#repair strong{margin-left:auto}
+#bar{height:.69rem;background:#fff2;margin:.5rem 0 1rem;mask:repeating-linear-gradient(90deg,black 0 calc(10% - 3px),transparent calc(10% - 3px) 10%)}
+#bar i{display:block;height:100%;background:var(--lime)}
+#repair strong{font-size:1.23rem;color:var(--mint)}
+#drive{right:2.4%;text-align:right}
+#drive b{font-size:2.6rem}
+#lane{margin-top:.46rem}
+#overlay{background:#071d2180;z-index:2;backdrop-filter:blur(4px)}
+article{width:min(35rem,85%);text-align:center;padding:2.3rem;background:#0c2929f7;border-top:.4rem solid var(--accent);border-radius:.75rem;box-shadow:0 1.5rem 5rem #0b222990}
+article small{letter-spacing:.27em;color:var(--accent)}
+h2{font-size:3.1rem;margin:.36rem 0;font-weight:900;transform:skew(-7deg)}
+article p{margin:.4rem 0 1rem}
+#stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem .55rem;padding:1.4rem 0;margin-bottom:1.65rem;border-block:1px solid #fff3}
+#stats b{display:block;font:bold italic 1.68rem Arial}
+#stats small{color:#b7cfc2;letter-spacing:0}
+@media(max-aspect-ratio:5/4){#home{top:36%}h1{font-size:9vw}#shade{background:linear-gradient(90deg,#092626ce,transparent),linear-gradient(#092626a3,transparent)}#roadname{display:none}#route{width:21vw}footer{gap:1.3vw}}
+@media(max-width:850px),(max-height:580px){:root{font-size:11px}#strip{gap:.75rem}#home p{margin-bottom:.75rem}#nav{top:20%}#toast{top:33%}article{padding:1.2rem}}
+@media(max-width:660px){footer{flex-wrap:wrap;height:auto;padding:.3rem}#strip{width:96%;justify-content:space-between}.racing header{top:13%}#nav{top:23%}#toast{top:34%}#home{top:34%}#route{width:41vw}.racing .tools #restart,.racing .tools #pause{display:none}#badge{bottom:17%}}

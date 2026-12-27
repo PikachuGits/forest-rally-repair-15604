@@ -1,0 +1,26 @@
+{
+  "node": "v22.22.3",
+  "browser": "160.0.8195.19",
+  "results": [
+    {
+      "name": "starter",
+      "command": "npm run dev",
+      "port": "auto",
+      "http": 200,
+      "webgl2": true,
+      "title": "森林越野修复站 · 起始工程",
+      "enter": true,
+      "errors": []
+    },
+    {
+      "name": "solution",
+      "command": "npm run dev",
+      "port": "auto",
+      "http": 200,
+      "webgl2": true,
+      "title": "森林越野修复站 · 林海拉力赛",
+      "enter": true,
+      "errors": []
+    }
+  ]
+}
